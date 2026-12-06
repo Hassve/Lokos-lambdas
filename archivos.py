@@ -37,7 +37,6 @@ def cargar_json(ruta):
     with open(ruta, "r", encoding="utf-8") as archivo:
         return json.load(archivo)
 
-
 def nombre_seguro(texto):
     limpio = ""
     for c in texto.strip().lower():
@@ -81,6 +80,7 @@ def leer_historial(ruta=ARCHIVO_HISTORIAL):
         return []
     _, filas = cargar_csv(ruta)
     return filas
+
 
 
 def cargar_dataframe(ruta):
